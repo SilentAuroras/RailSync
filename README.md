@@ -23,3 +23,8 @@ docker build -f docker/analyzer.dockerfile -t analyzer .
 # Website
 docker build -f docker/website.dockerfile -t website .
 ```
+
+4. Run tests
+```bash
+python -m unittest
+```
