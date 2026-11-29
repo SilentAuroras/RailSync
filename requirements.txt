@@ -5,4 +5,6 @@ azure-eventhub
 azure-eventhub-checkpointstoreblob-aio
 azure-identity
 fastapi
+jinja2
 prometheus_client
+uvicorn
